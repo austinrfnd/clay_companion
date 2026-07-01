@@ -333,7 +333,7 @@ This is a solo project, but the requirements are structured for collaboration:
 
 ## License
 
-[To be determined]
+Released under the [MIT License](LICENSE).
 
 ## Contact
 
